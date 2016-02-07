@@ -12,7 +12,11 @@ Repositories in use:
     https://github.com/TrinityCore/TrinityCore
 
 Contributors:
+
 Myself (Rudi)
+
 Ezra N. 
+
 SlackRtm developer daniel1111
+
 TrinityCore developers - A very special thank you to the TC developers as without them, none of this would be even remotely possible.
