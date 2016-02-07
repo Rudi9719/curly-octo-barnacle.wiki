@@ -7,8 +7,9 @@ COB is a sideproject I (Rudi) started after playing on a 3.3.5a TrinityCore serv
 Currently I am looking into the SlackRtm library as it is C++ like TrinityCore.
 
 Repositories in use:
-https://github.com/daniel1111/SlackRtm
-https://github.com/TrinityCore/TrinityCore
+
+    https://github.com/daniel1111/SlackRtm
+    https://github.com/TrinityCore/TrinityCore
 
 Contributors:
 Myself (Rudi)
